@@ -4,7 +4,7 @@
 #
 
 unified_mode true
-actions :add, :remove, :register, :deregister
+actions :add, :remove
 default_action :add
 
 attribute :druid_broker, kind_of: String, default: 'druid-broker.service:8082'
