@@ -1,6 +1,14 @@
 cookbook-rb-aioutliers CHANGELOG
 ===============
 
+## 1.0.0
+
+  - Miguel Negrón
+    - [7197ee5] Merge pull request #18 from redBorder/improvement/#27292_remove_consul
+  - manegron
+    - [7197ee5] Merge pull request #18 from redBorder/improvement/#27292_remove_consul
+    - [8f0c485] Remove consul dependencies
+
 ## 0.0.11
 
   - manegron
