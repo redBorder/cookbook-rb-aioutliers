@@ -1,6 +1,13 @@
 cookbook-rb-aioutliers CHANGELOG
 ===============
 
+## 1.0.1
+
+  - Miguel Negrón
+    - [29e53d1] Merge pull request #19 from redBorder/feature/sbom
+  - manegron
+    - [29e53d1] Generate the SBOM and the vulnerability report of each release
+
 ## 1.0.0
 
   - Miguel Negrón
