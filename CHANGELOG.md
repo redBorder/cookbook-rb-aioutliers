@@ -1,6 +1,13 @@
 cookbook-rb-aioutliers CHANGELOG
 ===============
 
+## 1.0.4
+
+  - Miguel Negrón
+    - [af38207] Merge pull request #25 from redBorder/improvement/#28026_cookbook_sbom_deps
+  - manegron
+    - [a798f1d] Add the cookbook dependencies and the installed packages to the SBOM
+
 ## 1.0.3
 
   - Miguel Negrón
