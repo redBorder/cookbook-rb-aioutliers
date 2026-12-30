@@ -1,6 +1,13 @@
 cookbook-rb-aioutliers CHANGELOG
 ===============
 
+## 1.0.3
+
+  - Miguel Negrón
+    - [6e5a138] Merge pull request #24 from redBorder/improvement/#28023_actions_node24
+  - manegron
+    - [25bd24c] Update the pinned actions to their Node 24 versions
+
 ## 1.0.2
 
   - Miguel Negrón
