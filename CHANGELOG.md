@@ -1,6 +1,13 @@
 cookbook-rb-aioutliers CHANGELOG
 ===============
 
+## 1.0.2
+
+  - Miguel Negrón
+    - [1e0d76e] Merge pull request #20 from redBorder/improvement/#27985_pin_ci_tools
+  - manegron
+    - [32a6cf2] Pin the CI tools and restrict the workflow token
+
 ## 1.0.1
 
   - Miguel Negrón
